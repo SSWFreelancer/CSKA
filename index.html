@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+		<meta name="format-detection" content="telephone=no">
+		<title>Форма сбора данных</title>
+		<link rel="stylesheet" href="css/style.css"> 
+		<script defer src="js/script.js"></script>	
+	</head>
+	<body>
+		<div class="wrapper">
+			<main class="main">
+				<div class="main__bg">
+					<img src="img/background.jpg" alt="">
+				</div>
+				<div class="main__container">
+					<div class="main__logos">
+						<div class="main__logo">
+							<img src="img/logo.svg" alt="">
+						</div>
+						<hr>
+						<div class="main__logo">
+							<img src="img/logo.png" alt="">
+						</div>
+					</div>
+					<div class="main__body">
+						<h1>
+							Участвуйте <nobr>в розыгрыше</nobr> Аэрофлота <nobr>и ПФК</nobr> ЦСКА
+						</h1>
+						<form action="" class="form" novalidate>
+							<div class="form__inputs">
+								<div class="form__input">
+									<input type="text" placeholder="Имя" required>
+									<label>
+										Имя
+									</label>
+								</div>
+								<div class="form__input">
+									<input type="number" required placeholder="сектор" min="1" max="10">
+									<label>
+										сектор (ложа)
+									</label>
+									<span>
+										Введите сектор от 1 до 10
+									</span>
+								</div>
+								<div class="form__input">
+									<input type="number" required placeholder="ряд" min="1" max="25">
+									<label>
+										ряд 
+									</label>
+									<span>
+										Введите ряд от 1 до 25
+									</span>
+								</div>
+								<div class="form__input">
+									<input type="number" required placeholder="место" min="1" max="100">
+									<label>
+										место 
+									</label>
+									<span>
+										Введите место от 1 до 100
+									</span>
+								</div>
+							</div>
+							<div class="form__bottom">
+								<label class="form__agree">
+									<input type="checkbox" required>
+									<span>
+										Согласен с 
+										<a href="">правилами розыгрыша</a>
+									</span>
+								</label>
+								<button class="form__button" disabled>
+									<svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M5.41175 4.45134L14.3638 4.3178L14.2302 13.2698L12.2439 13.2994L12.3269 7.7382L5.25725 14.8078L3.8737 13.4243L10.9433 6.35465L5.38212 6.43762L5.41175 4.45134Z" fill="#FFFFFF" />
+									</svg>
+									участвовать
+								</button>
+								<div class="form__error">
+									Заполните все поля
+								</div>
+							</div>
+							<div class="form__res">
+								<!-- <p class="red">
+									К сожалению, произошла ошибка в отправке формы. 
+									<br>
+									Пожалуйста, заполните заявку ещё раз.
+								</p> -->
+								<p>
+									Заявка успешно отправлена.
+								</p>
+								<a href="" class="form__button">
+									<svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M5.41175 4.45134L14.3638 4.3178L14.2302 13.2698L12.2439 13.2994L12.3269 7.7382L5.25725 14.8078L3.8737 13.4243L10.9433 6.35465L5.38212 6.43762L5.41175 4.45134Z" fill="#FFFFFF" />
+									</svg>
+									Заполнить <br>ещё раз
+								</a>
+							</div>
+						</form>
+					</div>
+				</div>
+			</main>
+		</div>
+	</body>
+</html>
